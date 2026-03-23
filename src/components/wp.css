@@ -1,0 +1,76 @@
+/* The entire page background behind the form */
+.waitlist-container {
+  padding: 100px 24px;
+  text-align: center;
+  background: radial-gradient(circle at center, #ffffff 0%, #f4f7f9 100%);
+  min-height: 80vh; 
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.waitlist-title {
+  font-size: 48px;
+  margin-bottom: 24px;
+  color: #1a202c;
+  font-weight: 800;
+  letter-spacing: -1px; /* Tighter letter spacing looks more modern */
+}
+
+/* Upgraded premium badge with a gradient and subtle shadow */
+.waitlist-badge {
+  background: linear-gradient(135deg, #eafbee 0%, #dcfce7 100%);
+  padding: 12px 24px;
+  border-radius: 30px; /* Pill shape */
+  display: inline-block;
+  margin-bottom: 48px;
+  color: #16a34a; /* Slightly darker green for contrast */
+  font-weight: 700;
+  font-size: 15px;
+  box-shadow: 0 4px 14px rgba(47, 181, 102, 0.15);
+  border: 1px solid rgba(47, 181, 102, 0.2);
+}
+
+/* Turn the form into a floating white card */
+.waitlist-form {
+  width: 100%;
+  max-width: 440px;
+  background: white;
+  padding: 40px;
+  border-radius: 24px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.06), 0 1px 3px rgba(0,0,0,0.02);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  border: 1px solid #f0f0f0;
+}
+
+/* Thicker, softer inputs like modern apps */
+.waitlist-input {
+  padding: 18px 20px;
+  border-radius: 12px;
+  border: 2px solid #edf2f7;
+  background-color: #f7fafc; /* Very light grey */
+  font-size: 16px;
+  font-family: inherit; 
+  outline: none;
+  transition: all 0.3s ease; 
+}
+
+/* Beautiful focus state that glows and lifts slightly */
+.waitlist-input:focus {
+  border-color: #ff758f;
+  background-color: white;
+  box-shadow: 0 0 0 4px rgba(255, 117, 143, 0.15);
+  transform: translateY(-2px);
+}
+
+/* Overriding our primary button slightly just for this form */
+.waitlist-btn {
+  width: 100%;
+  padding: 18px;
+  margin-top: 10px;
+  font-size: 18px;
+  border-radius: 12px;
+}
